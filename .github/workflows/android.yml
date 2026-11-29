@@ -144,7 +144,7 @@ jobs:
           echo "cHJpbnRmICdzZXQoRU5BQkxFX09QVCBPRkYgQ0FDSEUgQk9PTCAiIiBGT1JDRSlcbicgPiBDTWFrZUxpc3RzLnR4dC5uZXcgJiYgY2F0IENNYWtlTGlzdHMudHh0ID4+IENNYWtlTGlzdHMudHh0Lm5ldyAmJiBtdiBDTWFrZUxpc3RzLnR4dC5uZXcgQ01ha2VMaXN0cy50eHQgJiYgZ2l0IC1DIGV4dGVybmFsL3BzdnBmc3Rvb2xzIHN1Ym1vZHVsZSB1cGRhdGUgLS1pbml0IC0tcmVjdXJzaXZl" | base64 -d | sh
           echo "c2VkIC1pICdzL2NvbnN0ZXhwciBzdGQ6OnVpbnQzMl90IFBBR0VfU0laRSA9IDB4NDAwOy8jdW5kZWYgUEFHRV9TSVpFXG5jb25zdGV4cHIgc3RkOjp1aW50MzJfdCBQQUdFX1NJWkUgPSAweDQwMDsvJyBleHRlcm5hbC9wc3ZwZnN0b29scy9wc3ZwZnNwYXJzZXIvUGZzU2F2ZURhdGEuY3Bw" | base64 -d | sh
           echo "c2VkIC1pIC1lICdzL3N0ZDo6dGllKGltYWdlLCBhbGxvY2F0aW9uKSAqPSAqYWxsb2NhdG9yLmNyZWF0ZUltYWdlKGltYWdlX2luZm8sIHZtYV9hdXRvX2FsbG9jKTsvc3RkOjp0aWUoYWxsb2NhdGlvbiwgaW1hZ2UpID0gYWxsb2NhdG9yLmNyZWF0ZUltYWdlKGltYWdlX2luZm8sIHZtYV9hdXRvX2FsbG9jKTsvJyAtZSAncy9zdGQ6OnRpZShidWZmZXIsIGFsbG9jYXRpb24pICo9ICphbGxvY2F0b3IuY3JlYXRlQnVmZmVyKGJ1ZmZlcl9pbmZvLCBhbGxvY19jcmVhdGVfaW5mbywgYWxsb2NfaW5mbyk7L3N0ZDo6dGllKGFsbG9jYXRpb24sIGJ1ZmZlcikgPSBhbGxvY2F0b3IuY3JlYXRlQnVmZmVyKGJ1ZmZlcl9pbmZvLCBhbGxvY19jcmVhdGVfaW5mbywgYWxsb2NfaW5mbyk7Lycgdml0YTNrL3ZrdXRpbC9zcmMvb2JqZWN0cy5jcHA=" | base64 -d | sh
-          echo "cm0gLXJmIGV4dGVybmFsL2dsc2xhbmcgJiYgZ2l0IGNsb25lIC0tZGVwdGggMSBodHRwczovL2dpdGh1Yi5jb20vVml0YTNLL2dsc2xhbmcuZ2l0IGV4dGVybmFsL2dsc2xhbmc=" | base64 -d | sh
+          
                
                
                      

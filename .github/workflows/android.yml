@@ -146,9 +146,10 @@ jobs:
           echo "c2VkIC1pIC1lICdzL3N0ZDo6dGllKGltYWdlLCBhbGxvY2F0aW9uKSAqPSAqYWxsb2NhdG9yLmNyZWF0ZUltYWdlKGltYWdlX2luZm8sIHZtYV9hdXRvX2FsbG9jKTsvc3RkOjp0aWUoYWxsb2NhdGlvbiwgaW1hZ2UpID0gYWxsb2NhdG9yLmNyZWF0ZUltYWdlKGltYWdlX2luZm8sIHZtYV9hdXRvX2FsbG9jKTsvJyAtZSAncy9zdGQ6OnRpZShidWZmZXIsIGFsbG9jYXRpb24pICo9ICphbGxvY2F0b3IuY3JlYXRlQnVmZmVyKGJ1ZmZlcl9pbmZvLCBhbGxvY19jcmVhdGVfaW5mbywgYWxsb2NfaW5mbyk7L3N0ZDo6dGllKGFsbG9jYXRpb24sIGJ1ZmZlcikgPSBhbGxvY2F0b3IuY3JlYXRlQnVmZmVyKGJ1ZmZlcl9pbmZvLCBhbGxvY19jcmVhdGVfaW5mbywgYWxsb2NfaW5mbyk7Lycgdml0YTNrL3ZrdXRpbC9zcmMvb2JqZWN0cy5jcHA=" | base64 -d | sh
           echo "cm0gLXJmIGV4dGVybmFsL2dsc2xhbmcgJiYgZ2l0IGNsb25lIC0tZGVwdGggMSAtLWJyYW5jaCAxMi4wLjAgaHR0cHM6Ly9naXRodWIuY29tL0tocm9ub3NHcm91cC9nbHNsYW5nLmdpdCBleHRlcm5hbC9nbHNsYW5n" | base64 -d | sh
           echo "c2VkIC1pIC1lICdzL3N0ZDo6dGllKHZpdGFfc3VyZmFjZV9zdGFnaW5nLCB2aXRhX3N1cmZhY2Vfc3RhZ2luZ19hbGxvYykvc3RkOjp0aWUodml0YV9zdXJmYWNlX3N0YWdpbmdfYWxsb2MsIHZpdGFfc3VyZmFjZV9zdGFnaW5nKS9nJyAtZSAncy9zdGQ6OnRpZShpbWFnZS5pbWFnZSwgaW1hZ2UuYWxsb2NhdGlvbikvc3RkOjp0aWUoaW1hZ2UuYWxsb2NhdGlvbiwgaW1hZ2UuaW1hZ2UpL2cnIHZpdGEzay9yZW5kZXJlci9zcmMvdnVsa2FuL3NjcmVlbl9yZW5kZXJlci5jcHAgdml0YTNrL3JlbmRlcmVyL3NyYy92dWxrYW4vdGV4dHVyZS5jcHA=" | base64 -d | sh
-          echo "cm0gLXJmIGV4dGVybmFsL2ltZ3VpICYmIGdpdCBjbG9uZSAtLWRlcHRoIDEgLS1icmFuY2ggdjEuOTEuOSBodHRwczovL2dpdGh1Yi5jb20vb2Nvcm51dC9pbWd1aS5naXQgZXh0ZXJuYWwvaW1ndWk=" | base64 -d | sh
+          echo "cm0gLXJmIGV4dGVybmFsL2ltZ3VpICYmIGdpdCBjbG9uZSAtLWRlcHRoIDEgLS1icmFuY2ggdjEuOTAuOSBodHRwczovL2dpdGh1Yi5jb20vb2Nvcm51dC9pbWd1aS5naXQgZXh0ZXJuYWwvaW1ndWk=" | base64 -d | sh     
           echo "c2VkIC1pICdzL0ltVGV4dHVyZUlEIHRleHR1cmVfaWQgPSBudWxscHRyOy9JbVRleHR1cmVJRCB0ZXh0dXJlX2lkID0gMDsvZycgdml0YTNrL2d1aS9pbmNsdWRlL2d1aS9pbWd1aV9pbXBsX3NkbF9zdGF0ZS5o" | base64 -d | sh
           echo "c2VkIC1pICdzL3JldHVybiBudWxscHRyOy9yZXR1cm4gMDsvZycgdml0YTNrL2d1aS9zcmMvZ3VpLmNwcA==" | base64 -d | sh
+          echo "c2VkIC1pIC1lICdzL3N0ZDo6dGllKGJ1ZmZlciwgYnVmZmVyX2FsbG9jYXRpb24pL3N0ZDo6dGllKGJ1ZmZlcl9hbGxvY2F0aW9uLCBidWZmZXIpL2cnIC1lICdzL3N0ZDo6dGllKHRleHR1cmUtPmltYWdlLCB0ZXh0dXJlLT5hbGxvY2F0aW9uKS9zdGQ6OnRpZSh0ZXh0dXJlLT5hbGxvY2F0aW9uLCB0ZXh0dXJlLT5pbWFnZSkvZycgdml0YTNrL2d1aS9zcmMvaW1ndWlfaW1wbF9zZGxfdnVsa2FuLmNwcA==" | base64 -d | sh
                  
                
                
